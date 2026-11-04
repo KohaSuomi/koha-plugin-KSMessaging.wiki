@@ -64,7 +64,7 @@ perl <pluginsdir>/Koha/Plugin/Fi/KohaSuomi/KSMessaging/cronjobs/pate.pl --suomif
    - Print-tyyppisten lähetys Suomi.fi:n kautta
 
 ```
-perl -I <pluginsdir> <pluginsdir>/Koha/Plugin/Fi/KohaSuomi/KSMessaging/cronjobs/pate.pl --letters-as-suomifi-rest --test-id=<testihetu> --messages=<number>
+perl <pluginsdir>/Koha/Plugin/Fi/KohaSuomi/KSMessaging/cronjobs/pate.pl --letters-as-suomifi-rest --test-id=<testihetu> --messages=<number>
 ```
 
 6. Jos halutaan testata hetuttoman asiakkaan lähetystä, jätetään testihetu asettamatta. Tässä tapauksessa pitää sopia Postin kanssa, että he lähettävät sähköpostiin testitulosteen tarkistettavaksi.

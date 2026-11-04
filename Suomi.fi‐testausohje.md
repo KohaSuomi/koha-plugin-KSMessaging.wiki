@@ -48,7 +48,7 @@ suomifi:
 3. Vaihda väliaikainen salasana (tehtävä myös tuotantokäyttöönotossa) ja vaihda uusi salasana asetukseen.
 
 ```
-perl -I <pluginsdir> <pluginsdir>/Koha/Plugin/Fi/KohaSuomi/KSMessaging/cronjobs/change-suomifi-password.pl --old_password='<salasana>'
+perl <pluginsdir>/Koha/Plugin/Fi/KohaSuomi/KSMessaging/cronjobs/change-suomifi-password.pl --old_password='<salasana>'
 ```
 
 4. Muuta testikannassa muut pending-tilassa olevat viestit failed-tilaan. Jätä jäljelle testauksessa käytetyt. Testin voi ajaa vain yhdellä hetulla kerrallaan, joten jos halutaan eri hetulle eri kielisiä versioita, niin muuta viestien tiloja tarvittaessa.
@@ -58,7 +58,7 @@ perl -I <pluginsdir> <pluginsdir>/Koha/Plugin/Fi/KohaSuomi/KSMessaging/cronjobs/
    - Suomifi-tyyppisten viestien lähetys
 
 ```
-perl -I <pluginsdir> <pluginsdir>/Koha/Plugin/Fi/KohaSuomi/KSMessaging/cronjobs/pate.pl --suomifi --test-id=<testihetu> --messages=<number>
+perl <pluginsdir>/Koha/Plugin/Fi/KohaSuomi/KSMessaging/cronjobs/pate.pl --suomifi --test-id=<testihetu> --messages=<number>
 ```
 
    - Print-tyyppisten lähetys Suomi.fi:n kautta

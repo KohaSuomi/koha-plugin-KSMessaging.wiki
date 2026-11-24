@@ -10,3 +10,4 @@ Suomi.fi:n tai iPostin kautta. Katso asennus- ja määritysohjeet
 - [Suomi.fi‐testausohje](Suomi.fi‐testausohje)
 - [SuomiFi‐järjestelmäasetukset](SuomiFi‐järjestelmäasetukset)
 - [Sähköposti-ilmoitukset](Sähköposti-ilmoitukset)
+- [Viestijärjestelmä ja Suomi.fi](Viestijärjestelmä-ja-Suomi.fi)
